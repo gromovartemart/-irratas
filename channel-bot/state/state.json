@@ -1,7 +1,13 @@
 {
- "seen": [],
- "recent_titles": [],
- "last_news_at": null,
- "daily": {},
+ "seen": [
+  "a29103c3ed700016"
+ ],
+ "recent_titles": [
+  "Ethereum wallets should be quantum-safe without moving funds in 2027"
+ ],
+ "last_news_at": "2026-12-20T10:35:45.145006+00:00",
+ "daily": {
+  "2026-12-20": 1
+ },
  "done": []
 }
