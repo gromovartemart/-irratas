@@ -1,0 +1,61 @@
+name: channel-bot
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Что запустить"
+        type: choice
+        default: auto
+        options: [auto, news, sessions, scheduled, check]
+      dry_run:
+        description: "Пробный запуск: ничего не публиковать и не сохранять"
+        type: boolean
+        default: true
+
+concurrency:
+  group: channel-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run bot
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          MODE: ${{ inputs.mode || 'auto' }}
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+        run: |
+          if [ -n "$DRY" ]; then
+            python -m bot.main --mode "$MODE" --dry-run
+          else
+            python -m bot.main --mode "$MODE"
+          fi
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "channel-bot"
+          git config user.email "channel-bot@users.noreply.github.com"
+          git add state/state.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "state: update"
+            git pull --rebase --autostash || true
+            git push
+          fi
