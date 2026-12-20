@@ -1,13 +1,17 @@
 {
  "seen": [
-  "a29103c3ed700016"
+  "a29103c3ed700016",
+  "5c23c34e31918b8d",
+  "c6550a3729ec0bd6"
  ],
  "recent_titles": [
-  "Ethereum wallets should be quantum-safe without moving funds in 2027"
+  "Ethereum wallets should be quantum-safe without moving funds in 2027",
+  "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+  "How Micron morphed into one of America’s biggest moneymakers — in three charts"
  ],
- "last_news_at": "2026-12-20T10:35:45.145006+00:00",
+ "last_news_at": "2026-12-20T15:44:48.861659+00:00",
  "daily": {
-  "2026-12-20": 1
+  "2026-12-20": 3
  },
  "done": []
 }
