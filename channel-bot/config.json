@@ -1,0 +1,70 @@
+{
+  "channel": {
+    "name": "НАЗВАНИЕ КАНАЛА",
+    "topic": "криптовалюты, биржи и фондовый рынок"
+  },
+  "hashtags": ["#крипта", "#биржа"],
+  "disclaimer": "Не является инвестиционной рекомендацией.",
+  "news": {
+    "interval_minutes": 80,
+    "daily_cap": 15,
+    "per_run": 1,
+    "max_age_hours": 12,
+    "max_candidates": 20,
+    "quiet_hours_msk": null,
+    "feeds": [
+      {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"},
+      {"name": "Cointelegraph", "url": "https://cointelegraph.com/rss"},
+      {"name": "Decrypt", "url": "https://decrypt.co/feed"},
+      {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
+      {"name": "CryptoSlate", "url": "https://cryptoslate.com/feed/"},
+      {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/feed"},
+      {"name": "CNBC Markets", "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html"},
+      {"name": "MarketWatch", "url": "https://feeds.marketwatch.com/marketwatch/topstories/"}
+    ]
+  },
+  "sessions": {
+    "label": "Уолл-стрит (NYSE и Nasdaq)",
+    "open": "09:30",
+    "close": "16:00",
+    "open_window_min": 60,
+    "close_window_min": 90,
+    "early_close": {
+      "2026-12-24": "13:00",
+      "2027-11-26": "13:00"
+    },
+    "holidays": {
+      "2026-12-25": "Рождество",
+      "2027-01-01": "Новый год",
+      "2027-01-18": "День Мартина Лютера Кинга",
+      "2027-02-15": "День президентов",
+      "2027-03-26": "Страстная пятница",
+      "2027-05-31": "День памяти",
+      "2027-06-18": "Juneteenth (перенос с 19 июня)",
+      "2027-07-05": "День независимости (перенос с 4 июля)",
+      "2027-09-06": "День труда",
+      "2027-11-25": "День благодарения",
+      "2027-12-24": "Рождество (перенос с 25 декабря)"
+    }
+  },
+  "movers": {
+    "enabled": true,
+    "top": 5,
+    "bottom": 3,
+    "rally_window": ["2026-12-24", "2027-01-05"],
+    "tickers": {
+      "AAPL": "Apple",
+      "MSFT": "Microsoft",
+      "NVDA": "Nvidia",
+      "AMZN": "Amazon",
+      "GOOGL": "Alphabet",
+      "META": "Meta",
+      "TSLA": "Tesla",
+      "COIN": "Coinbase",
+      "MSTR": "Strategy",
+      "HOOD": "Robinhood",
+      "MARA": "MARA Holdings",
+      "RIOT": "Riot Platforms"
+    }
+  }
+}
