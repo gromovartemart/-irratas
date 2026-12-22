@@ -98,6 +98,9 @@ def collect(cfg, now, verbose=False):
             print(f"[feed] {f['name']}: {type(e).__name__}: {e}", file=sys.stderr)
             continue
         fresh = [i for i in items if cutoff <= i["published"] <= now + dt.timedelta(hours=1)]
+        kws = [k.lower() for k in f.get("keywords", [])]
+        if kws:  # для общих лент оставляем только материалы по теме канала
+            fresh = [i for i in fresh if any(k in (i["title"] + " " + i["summary"]).lower() for k in kws)]
         if verbose:
             print(f"[feed] {f['name']}: всего {len(items)}, свежих {len(fresh)}")
         out.extend(fresh)
