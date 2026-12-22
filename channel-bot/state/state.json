@@ -10,7 +10,9 @@
   "bbfe957d9614415c",
   "043a2bf5f6f78168",
   "050256b2c82c34ed",
-  "25042932180cfaa1"
+  "25042932180cfaa1",
+  "3c5d45cd01a8e025",
+  "40805418a925b2f6"
  ],
  "recent_titles": [
   "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -23,12 +25,15 @@
   "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
   "Here’s what happened in crypto today",
   "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-  "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin"
+  "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+  "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
+  "Bitcoin wallet provider Casa warns of phishing after customer data breach"
  ],
- "last_news_at": "2026-12-21T18:03:22.443027+00:00",
+ "last_news_at": "2026-12-22T00:55:24.578999+00:00",
  "daily": {
   "2026-12-20": 5,
-  "2026-12-21": 6
+  "2026-12-21": 6,
+  "2026-12-22": 2
  },
  "done": []
 }
