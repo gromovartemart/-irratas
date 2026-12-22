@@ -12,7 +12,9 @@
   "050256b2c82c34ed",
   "25042932180cfaa1",
   "3c5d45cd01a8e025",
-  "40805418a925b2f6"
+  "40805418a925b2f6",
+  "54b358bf666eeed9",
+  "dfbd13412c748ad8"
  ],
  "recent_titles": [
   "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -27,13 +29,15 @@
   "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
   "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
   "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
-  "Bitcoin wallet provider Casa warns of phishing after customer data breach"
+  "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+  "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
+  "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño"
  ],
- "last_news_at": "2026-12-22T00:55:24.578999+00:00",
+ "last_news_at": "2026-12-22T07:13:55.804832+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
-  "2026-12-22": 2
+  "2026-12-22": 4
  },
  "done": []
 }
