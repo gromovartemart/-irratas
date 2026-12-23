@@ -24,7 +24,9 @@
   "1df22492c6c0fd56",
   "a3e76dd8c52bd562",
   "c133b880698ae516",
-  "4f743fc3ef83b564"
+  "4f743fc3ef83b564",
+  "f0e1866da24b6e3b",
+  "770b46a5417ecfae"
  ],
  "recent_titles": [
   "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -51,14 +53,16 @@
   "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
   "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
   "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-  "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'"
+  "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+  "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+  "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day"
  ],
- "last_news_at": "2026-12-23T14:34:29.768957+00:00",
+ "last_news_at": "2026-12-23T20:22:05.930384+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
   "2026-12-22": 8,
-  "2026-12-23": 6
+  "2026-12-23": 8
  },
  "done": [
   "open-2026-12-23"
