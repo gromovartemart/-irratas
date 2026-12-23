@@ -22,7 +22,9 @@
   "2031527f4f63beb8",
   "e924866374173160",
   "1df22492c6c0fd56",
-  "a3e76dd8c52bd562"
+  "a3e76dd8c52bd562",
+  "c133b880698ae516",
+  "4f743fc3ef83b564"
  ],
  "recent_titles": [
   "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -47,14 +49,18 @@
   "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
   "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
   "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-  "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets"
+  "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+  "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+  "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'"
  ],
- "last_news_at": "2026-12-23T06:55:14.199376+00:00",
+ "last_news_at": "2026-12-23T14:34:29.768957+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
   "2026-12-22": 8,
-  "2026-12-23": 4
+  "2026-12-23": 6
  },
- "done": []
+ "done": [
+  "open-2026-12-23"
+ ]
 }
