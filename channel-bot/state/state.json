@@ -28,7 +28,9 @@
   "f0e1866da24b6e3b",
   "770b46a5417ecfae",
   "374df57ea3d4a4e2",
-  "db3d1013309aa02b"
+  "db3d1013309aa02b",
+  "db0c80fca169cee7",
+  "913e89f396251e8e"
  ],
  "recent_titles": [
   "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -59,15 +61,17 @@
   "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
   "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
   "5 unsettling ways AI could change privacy forever",
-  "US sues California to keep Kalshi’s sports prediction markets open"
+  "US sues California to keep Kalshi’s sports prediction markets open",
+  "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
+  "Over 70% of surveyed Korean banks, brokers eye stablecoin deals"
  ],
- "last_news_at": "2026-12-24T00:36:16.948098+00:00",
+ "last_news_at": "2026-12-24T06:56:41.934329+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
   "2026-12-22": 8,
   "2026-12-23": 8,
-  "2026-12-24": 2
+  "2026-12-24": 4
  },
  "done": [
   "open-2026-12-23"
