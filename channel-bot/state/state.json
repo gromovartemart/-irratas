@@ -32,7 +32,9 @@
   "db0c80fca169cee7",
   "913e89f396251e8e",
   "1418c3fbc7123dba",
-  "77b8145c4fb1217a"
+  "77b8145c4fb1217a",
+  "0459cd8c0cd6546e",
+  "1ce50044b2865bd5"
  ],
  "recent_titles": [
   "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -67,15 +69,17 @@
   "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
   "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-  "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage"
+  "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+  "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
+  "The year in data: 5 charts that show how crypto changed in 2026"
  ],
- "last_news_at": "2026-12-24T14:37:57.587587+00:00",
+ "last_news_at": "2026-12-24T20:25:16.555152+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
   "2026-12-22": 8,
   "2026-12-23": 8,
-  "2026-12-24": 6
+  "2026-12-24": 8
  },
  "done": [
   "open-2026-12-23",
