@@ -36,7 +36,9 @@
   "0459cd8c0cd6546e",
   "1ce50044b2865bd5",
   "cc179a429e70ad55",
-  "10655720cdb548a2"
+  "10655720cdb548a2",
+  "21bb99e036dbade4",
+  "cfba41fe14650883"
  ],
  "recent_titles": [
   "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -75,19 +77,22 @@
   "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
   "The year in data: 5 charts that show how crypto changed in 2026",
   "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
-  "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?"
+  "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+  "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+  "6 of the biggest crypto security questions this year"
  ],
- "last_news_at": "2026-12-25T00:29:49.138317+00:00",
+ "last_news_at": "2026-12-25T06:49:09.752828+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
   "2026-12-22": 8,
   "2026-12-23": 8,
   "2026-12-24": 8,
-  "2026-12-25": 2
+  "2026-12-25": 4
  },
  "done": [
   "open-2026-12-23",
-  "open-2026-12-24"
+  "open-2026-12-24",
+  "closed-2026-12-25"
  ]
 }
