@@ -40,11 +40,11 @@
   "21bb99e036dbade4",
   "cfba41fe14650883",
   "f6d267c7dd09bab6",
-  "b94098efbe6d7998"
+  "b94098efbe6d7998",
+  "2ee3530b4aaceba0",
+  "e19d2906d7cae8a5"
  ],
  "recent_titles": [
-  "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-  "How Micron morphed into one of America’s biggest moneymakers — in three charts",
   "OpenAI researchers scored 51% on the Codex decisions they rated most important",
   "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
   "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
@@ -82,16 +82,18 @@
   "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
   "6 of the biggest crypto security questions this year",
   "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-  "Bitcoin: The Fed Stole Christmas"
+  "Bitcoin: The Fed Stole Christmas",
+  "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+  "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026"
  ],
- "last_news_at": "2026-12-25T14:27:03.885118+00:00",
+ "last_news_at": "2026-12-25T19:59:46.440268+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
   "2026-12-22": 8,
   "2026-12-23": 8,
   "2026-12-24": 8,
-  "2026-12-25": 6
+  "2026-12-25": 8
  },
  "done": [
   "open-2026-12-23",
