@@ -44,11 +44,11 @@
   "2ee3530b4aaceba0",
   "e19d2906d7cae8a5",
   "c2fb9328f77b3bae",
-  "625f928363d3e61e"
+  "625f928363d3e61e",
+  "8b52faf8f7afd9b7",
+  "b5613691af47b5a3"
  ],
  "recent_titles": [
-  "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-  "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
   "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
   "Here’s what happened in crypto today",
   "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
@@ -86,9 +86,11 @@
   "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
   "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
   "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-  "Lido operator Launchnodes to exit Ethereum validators following security breach"
+  "Lido operator Launchnodes to exit Ethereum validators following security breach",
+  "Finland’s plan to automate crypto taxes has one big problem",
+  "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
  ],
- "last_news_at": "2026-12-25T23:48:42.475081+00:00",
+ "last_news_at": "2026-12-26T03:59:56.562751+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
@@ -96,7 +98,7 @@
   "2026-12-23": 8,
   "2026-12-24": 8,
   "2026-12-25": 8,
-  "2026-12-26": 2
+  "2026-12-26": 4
  },
  "done": [
   "open-2026-12-23",
