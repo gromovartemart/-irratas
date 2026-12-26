@@ -49,11 +49,11 @@
   "b5613691af47b5a3",
   "506c7df327dd5337",
   "6db6ada0fbd67a3a",
-  "f3323d96a5e70dc2"
+  "f3323d96a5e70dc2",
+  "d03fdc5c998cec2f",
+  "a5a638c276e083b0"
  ],
  "recent_titles": [
-  "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
-  "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
   "Bitcoin wallet provider Casa warns of phishing after customer data breach",
   "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
   "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -91,9 +91,11 @@
   "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
   "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
   "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
-  "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31"
+  "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+  "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+  "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ"
  ],
- "last_news_at": "2026-12-26T16:44:39.566745+00:00",
+ "last_news_at": "2026-12-26T20:36:31.818755+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
@@ -101,7 +103,7 @@
   "2026-12-23": 8,
   "2026-12-24": 8,
   "2026-12-25": 8,
-  "2026-12-26": 7
+  "2026-12-26": 9
  },
  "done": [
   "open-2026-12-23",
