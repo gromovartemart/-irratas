@@ -47,11 +47,11 @@
   "625f928363d3e61e",
   "8b52faf8f7afd9b7",
   "b5613691af47b5a3",
-  "506c7df327dd5337"
+  "506c7df327dd5337",
+  "6db6ada0fbd67a3a",
+  "f3323d96a5e70dc2"
  ],
  "recent_titles": [
-  "Here’s what happened in crypto today",
-  "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
   "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
   "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
   "Bitcoin wallet provider Casa warns of phishing after customer data breach",
@@ -89,9 +89,11 @@
   "Lido operator Launchnodes to exit Ethereum validators following security breach",
   "Finland’s plan to automate crypto taxes has one big problem",
   "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-  "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight"
+  "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+  "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
+  "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31"
  ],
- "last_news_at": "2026-12-26T10:52:57.814722+00:00",
+ "last_news_at": "2026-12-26T16:44:39.566745+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
@@ -99,7 +101,7 @@
   "2026-12-23": 8,
   "2026-12-24": 8,
   "2026-12-25": 8,
-  "2026-12-26": 5
+  "2026-12-26": 7
  },
  "done": [
   "open-2026-12-23",
