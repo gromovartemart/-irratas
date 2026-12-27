@@ -57,11 +57,11 @@
   "7d6654d682de34f7",
   "f6e77b31a46adbd4",
   "fa68fb9ec7a0b4f9",
-  "4248afd5ba16e0b3"
+  "4248afd5ba16e0b3",
+  "8017b1d6586c80b8",
+  "92c30cc686e58464"
  ],
  "recent_titles": [
-  "Gemini expands prediction market business as crypto trading slows",
-  "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
   "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
   "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
   "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
@@ -99,9 +99,11 @@
   "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
   "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
   "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-  "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve"
+  "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
+  "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+  "The Year in Gaming 2026: AI Changes the Game"
  ],
- "last_news_at": "2026-12-27T13:46:40.843732+00:00",
+ "last_news_at": "2026-12-27T18:39:52.638173+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
@@ -110,7 +112,7 @@
   "2026-12-24": 8,
   "2026-12-25": 8,
   "2026-12-26": 9,
-  "2026-12-27": 6
+  "2026-12-27": 8
  },
  "done": [
   "open-2026-12-23",
