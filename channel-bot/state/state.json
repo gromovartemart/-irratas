@@ -64,11 +64,11 @@
   "d5eed9736cce90ac",
   "ee42f6a67b526f3b",
   "abcdc15b65a8f087",
-  "0dc631e0199070b4"
+  "0dc631e0199070b4",
+  "2234d1b8757495ce",
+  "f3b43f834e191c1a"
  ],
  "recent_titles": [
-  "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-  "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
   "5 unsettling ways AI could change privacy forever",
   "US sues California to keep Kalshi’s sports prediction markets open",
   "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
@@ -106,9 +106,11 @@
   "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
   "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
   "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-  "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt"
+  "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+  "Coinbase closes third Solana transfer alert since Christmas Day",
+  "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
  ],
- "last_news_at": "2026-12-28T10:41:36.257526+00:00",
+ "last_news_at": "2026-12-28T21:17:30.026652+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
@@ -118,11 +120,13 @@
   "2026-12-25": 8,
   "2026-12-26": 9,
   "2026-12-27": 8,
-  "2026-12-28": 5
+  "2026-12-28": 5,
+  "2026-12-29": 2
  },
  "done": [
   "open-2026-12-23",
   "open-2026-12-24",
-  "closed-2026-12-25"
+  "closed-2026-12-25",
+  "close-2026-12-28"
  ]
 }
