@@ -62,11 +62,11 @@
   "92c30cc686e58464",
   "344e1fa6ba0e3d43",
   "d5eed9736cce90ac",
-  "ee42f6a67b526f3b"
+  "ee42f6a67b526f3b",
+  "abcdc15b65a8f087",
+  "0dc631e0199070b4"
  ],
  "recent_titles": [
-  "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-  "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
   "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
   "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
   "5 unsettling ways AI could change privacy forever",
@@ -104,9 +104,11 @@
   "The Year in Gaming 2026: AI Changes the Game",
   "Disconnected your wallet from Pala? Your NFTs could still be at risk",
   "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-  "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning"
+  "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+  "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+  "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt"
  ],
- "last_news_at": "2026-12-28T02:34:59.821262+00:00",
+ "last_news_at": "2026-12-28T10:41:36.257526+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
@@ -116,7 +118,7 @@
   "2026-12-25": 8,
   "2026-12-26": 9,
   "2026-12-27": 8,
-  "2026-12-28": 3
+  "2026-12-28": 5
  },
  "done": [
   "open-2026-12-23",
