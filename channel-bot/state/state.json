@@ -66,11 +66,11 @@
   "abcdc15b65a8f087",
   "0dc631e0199070b4",
   "2234d1b8757495ce",
-  "f3b43f834e191c1a"
+  "f3b43f834e191c1a",
+  "b93530fb61408288",
+  "b53704957f5cb295"
  ],
  "recent_titles": [
-  "5 unsettling ways AI could change privacy forever",
-  "US sues California to keep Kalshi’s sports prediction markets open",
   "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
   "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
@@ -108,9 +108,11 @@
   "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
   "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
   "Coinbase closes third Solana transfer alert since Christmas Day",
-  "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
+  "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
+  "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?"
  ],
- "last_news_at": "2026-12-28T21:17:30.026652+00:00",
+ "last_news_at": "2026-12-29T03:50:40.513024+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
@@ -121,7 +123,7 @@
   "2026-12-26": 9,
   "2026-12-27": 8,
   "2026-12-28": 5,
-  "2026-12-29": 2
+  "2026-12-29": 4
  },
  "done": [
   "open-2026-12-23",
