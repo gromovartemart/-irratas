@@ -68,11 +68,11 @@
   "2234d1b8757495ce",
   "f3b43f834e191c1a",
   "b93530fb61408288",
-  "b53704957f5cb295"
+  "b53704957f5cb295",
+  "faae24c37ee52a0d",
+  "6b169c4b1250895b"
  ],
  "recent_titles": [
-  "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
-  "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
   "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
   "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
   "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
@@ -110,9 +110,11 @@
   "Coinbase closes third Solana transfer alert since Christmas Day",
   "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
   "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
-  "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?"
+  "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+  "Bitcoin buyers returned over Christmas but one crucial warning signal got worse",
+  "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?"
  ],
- "last_news_at": "2026-12-29T03:50:40.513024+00:00",
+ "last_news_at": "2026-12-29T11:53:40.279979+00:00",
  "daily": {
   "2026-12-20": 5,
   "2026-12-21": 6,
@@ -123,7 +125,7 @@
   "2026-12-26": 9,
   "2026-12-27": 8,
   "2026-12-28": 5,
-  "2026-12-29": 4
+  "2026-12-29": 6
  },
  "done": [
   "open-2026-12-23",
