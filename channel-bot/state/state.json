@@ -72,11 +72,11 @@
   "faae24c37ee52a0d",
   "6b169c4b1250895b",
   "cdaa93f6ce7347ed",
-  "c42a63641e81c023"
+  "c42a63641e81c023",
+  "84533eb6083c51ad",
+  "349674d7857b6ff9"
  ],
  "recent_titles": [
-  "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
-  "The year in data: 5 charts that show how crypto changed in 2026",
   "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
   "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
   "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
@@ -114,11 +114,12 @@
   "Bitcoin buyers returned over Christmas but one crucial warning signal got worse",
   "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
   "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-  "One French bank breach accounts for 92% of $254 million in tracked bank thefts"
+  "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
+  "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+  "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech."
  ],
- "last_news_at": "2026-12-29T19:28:26.316095+00:00",
+ "last_news_at": "2026-12-30T00:55:48.604117+00:00",
  "daily": {
-  "2026-12-20": 5,
   "2026-12-21": 6,
   "2026-12-22": 8,
   "2026-12-23": 8,
@@ -127,7 +128,8 @@
   "2026-12-26": 9,
   "2026-12-27": 8,
   "2026-12-28": 5,
-  "2026-12-29": 8
+  "2026-12-29": 8,
+  "2026-12-30": 2
  },
  "done": [
   "open-2026-12-23",
