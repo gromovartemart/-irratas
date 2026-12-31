@@ -82,11 +82,11 @@
   "6fddfce7d8a60a93",
   "2ea6a348fa27276d",
   "7c32bc89567443aa",
-  "5484afad8a60f8ac"
+  "5484afad8a60f8ac",
+  "8360627b4e95c775",
+  "dac931006d32acc5"
  ],
  "recent_titles": [
-  "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-  "Lido operator Launchnodes to exit Ethereum validators following security breach",
   "Finland’s plan to automate crypto taxes has one big problem",
   "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
   "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
@@ -124,9 +124,11 @@
   "Satoshi Nakamoto may own another $1 billion in Bitcoin and 50 BTC reveal why counting it is so difficult",
   "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
   "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
-  "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs"
+  "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
+  "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+  "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026"
  ],
- "last_news_at": "2026-12-31T02:05:08.905343+00:00",
+ "last_news_at": "2026-12-31T09:42:00.307388+00:00",
  "daily": {
   "2026-12-22": 8,
   "2026-12-23": 8,
@@ -137,7 +139,7 @@
   "2026-12-28": 5,
   "2026-12-29": 8,
   "2026-12-30": 6,
-  "2026-12-31": 4
+  "2026-12-31": 6
  },
  "done": [
   "open-2026-12-23",
