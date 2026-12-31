@@ -86,11 +86,11 @@
   "8360627b4e95c775",
   "dac931006d32acc5",
   "4bd7cae1857058d0",
-  "f3eec80745b112c1"
+  "f3eec80745b112c1",
+  "3a579721d34e68e5",
+  "f23d31eaf9576fbc"
  ],
  "recent_titles": [
-  "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
-  "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
   "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
   "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
   "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
@@ -128,11 +128,12 @@
   "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
   "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
   "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
-  "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It"
+  "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+  "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+  "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes"
  ],
- "last_news_at": "2026-12-31T17:39:01.451080+00:00",
+ "last_news_at": "2026-12-31T22:59:51.758670+00:00",
  "daily": {
-  "2026-12-22": 8,
   "2026-12-23": 8,
   "2026-12-24": 8,
   "2026-12-25": 8,
@@ -141,7 +142,8 @@
   "2026-12-28": 5,
   "2026-12-29": 8,
   "2026-12-30": 6,
-  "2026-12-31": 8
+  "2026-12-31": 8,
+  "2027-01-01": 2
  },
  "done": [
   "open-2026-12-23",
