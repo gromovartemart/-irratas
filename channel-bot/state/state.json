@@ -84,11 +84,11 @@
   "7c32bc89567443aa",
   "5484afad8a60f8ac",
   "8360627b4e95c775",
-  "dac931006d32acc5"
+  "dac931006d32acc5",
+  "4bd7cae1857058d0",
+  "f3eec80745b112c1"
  ],
  "recent_titles": [
-  "Finland’s plan to automate crypto taxes has one big problem",
-  "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
   "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
   "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
   "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
@@ -126,9 +126,11 @@
   "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
   "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
   "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-  "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026"
+  "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+  "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
+  "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It"
  ],
- "last_news_at": "2026-12-31T09:42:00.307388+00:00",
+ "last_news_at": "2026-12-31T17:39:01.451080+00:00",
  "daily": {
   "2026-12-22": 8,
   "2026-12-23": 8,
@@ -139,7 +141,7 @@
   "2026-12-28": 5,
   "2026-12-29": 8,
   "2026-12-30": 6,
-  "2026-12-31": 6
+  "2026-12-31": 8
  },
  "done": [
   "open-2026-12-23",
