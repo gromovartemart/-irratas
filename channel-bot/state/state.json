@@ -96,11 +96,11 @@
   "a35d395bb38cbda9",
   "7654824c2ff92ba0",
   "5178acfc957b8cb1",
-  "e547823d81fdc7c1"
+  "e547823d81fdc7c1",
+  "b56771119c13bb07",
+  "90946eb3770c6ed3"
  ],
  "recent_titles": [
-  "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
-  "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
   "The Year in Gaming 2026: AI Changes the Game",
   "Disconnected your wallet from Pala? Your NFTs could still be at risk",
   "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
@@ -138,9 +138,11 @@
   "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
   "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
   "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-  "South Korea’s landmark crypto bill stuck in limbo over two major sticking points"
+  "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+  "China proposes AI law requiring companies to keep systems under control",
+  "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran"
  ],
- "last_news_at": "2027-01-02T01:24:34.832406+00:00",
+ "last_news_at": "2027-01-02T07:59:47.041977+00:00",
  "daily": {
   "2026-12-24": 8,
   "2026-12-25": 8,
@@ -151,7 +153,7 @@
   "2026-12-30": 6,
   "2026-12-31": 8,
   "2027-01-01": 8,
-  "2027-01-02": 2
+  "2027-01-02": 4
  },
  "done": [
   "open-2026-12-23",
