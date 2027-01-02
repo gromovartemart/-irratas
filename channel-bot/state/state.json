@@ -94,11 +94,11 @@
   "f1400530ecb03a86",
   "b7982409c9dbaa05",
   "a35d395bb38cbda9",
-  "7654824c2ff92ba0"
+  "7654824c2ff92ba0",
+  "5178acfc957b8cb1",
+  "e547823d81fdc7c1"
  ],
  "recent_titles": [
-  "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-  "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
   "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
   "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
   "The Year in Gaming 2026: AI Changes the Game",
@@ -136,11 +136,12 @@
   "Relay halts services as 2027 kicks off with suspected $11M exploit",
   "XRP ETF investors face a cost that even a doubling in price cannot erase",
   "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
-  "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout"
+  "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+  "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "South Korea’s landmark crypto bill stuck in limbo over two major sticking points"
  ],
- "last_news_at": "2027-01-01T20:13:29.618947+00:00",
+ "last_news_at": "2027-01-02T01:24:34.832406+00:00",
  "daily": {
-  "2026-12-23": 8,
   "2026-12-24": 8,
   "2026-12-25": 8,
   "2026-12-26": 9,
@@ -149,7 +150,8 @@
   "2026-12-29": 8,
   "2026-12-30": 6,
   "2026-12-31": 8,
-  "2027-01-01": 8
+  "2027-01-01": 8,
+  "2027-01-02": 2
  },
  "done": [
   "open-2026-12-23",
